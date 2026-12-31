@@ -1,6 +1,6 @@
 {
   "name": "@comchatx/cx-changes",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Lists, day by day, the Amazon prices and ads that cx and its helpers changed.",
   "license": "MIT",
   "author": "ComChatX",
