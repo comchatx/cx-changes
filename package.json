@@ -1,0 +1,88 @@
+{
+  "name": "@comchatx/cx-changes",
+  "version": "0.0.1",
+  "description": "Lists, day by day, the Amazon prices and ads that cx and its helpers changed.",
+  "license": "MIT",
+  "author": "ComChatX",
+  "homepage": "https://github.com/comchatx/cx-changes#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/comchatx/cx-changes.git"
+  },
+  "bugs": "https://github.com/comchatx/cx-changes/issues",
+  "keywords": [
+    "pi-package"
+  ],
+  "type": "module",
+  "pi": {
+    "extensions": [
+      "./extensions/changes.ts"
+    ]
+  },
+  "files": [
+    "extensions",
+    "page",
+    "README.zh-CN.md"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "comchatx": {
+    "builds": [
+      "@comchatx/cx-board"
+    ],
+    "board": {
+      "tab": "store-changes",
+      "page": "page/changes.html",
+      "name": {
+        "zh": "cx 的更改",
+        "en": "Changes by cx"
+      }
+    },
+    "parts": {
+      "cx-changes-list": "page/changes.js"
+    },
+    "name": "Changes by cx",
+    "nameZh": "cx 的更改",
+    "about": "按天列出 cx 和帮手改过的亚马逊价格和广告。",
+    "mark": {
+      "on": "cx",
+      "cx": [
+        {
+          "x": 7.744,
+          "y": 16.256,
+          "size": 22.216
+        }
+      ],
+      "draw": [
+        {
+          "d": "M13.1 5.6A5.3 5.3 0 1 1 14.65 9.1",
+          "width": 2
+        },
+        {
+          "d": "M9.9 4.7H16.3L13.1 8.7Z"
+        },
+        {
+          "d": "M18.4 2.5V5.7L20.5 7.2",
+          "width": 1.8
+        }
+      ]
+    },
+    "section": "extensions",
+    "order": 81
+  },
+  "devDependencies": {
+    "@comchatx/cx-board": "0.9.3",
+    "@comchatx/cx-schedule": "0.18.0",
+    "@earendil-works/pi-coding-agent": "1.6.1",
+    "@types/node": "26.2.0",
+    "cx-sources": "0.3.0",
+    "happy-dom": "20.14.5",
+    "typescript": "7.0.2",
+    "vitest": "4.1.11"
+  },
+  "peerDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  }
+}
